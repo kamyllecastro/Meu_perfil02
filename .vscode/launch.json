@@ -1,0 +1,17 @@
+{
+  "meu_perfil": {
+    "nome": "Nicolly",
+    "idade": 16
+  },
+  "meu_endereco": {
+    "rua": "Boa Vista",
+    "cidade": "Campo Largo",
+    "estado": "Paraná",
+    "CEP": "83648000"
+  },
+   "Escolaridade": {
+    "curso": "Desenvolvimento de Sistemas",
+    "instituicao": "CEOPA"
+  }
+
+}
